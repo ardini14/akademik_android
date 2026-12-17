@@ -1,10 +1,10 @@
-package com.example.akademik.adapter
+package com.diraardini_2511530009.akademik.adapter
 
 import android.view.LayoutInflater
 import android.view.ViewGroup
 import androidx.recyclerview.widget.RecyclerView
-import com.example.akademik.databinding.ItemMahasiswaBinding
-import com.example.akademik.model.Mahasiswa
+import com.diraardini_2511530009.akademik.databinding.ItemMahasiswaBinding
+import com.diraardini_2511530009.akademik.model.Mahasiswa
 
 class MahasiswaAdapter(
     private var items: List<Mahasiswa> = emptyList(),

@@ -1,4 +1,4 @@
-package com.example.akademik.model
+package com.diraardini_2511530009.akademik.model
 
 import com.google.gson.annotations.SerializedName
 

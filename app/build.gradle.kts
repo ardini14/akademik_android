@@ -3,13 +3,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.akademik"
+    namespace = "com.diraardini_2511530009.akademik"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.akademik"
+        applicationId = "com.diraardini_2511530009.akademik"
         minSdk = 24
         targetSdk = 37
         versionCode = 1

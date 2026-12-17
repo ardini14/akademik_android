@@ -1,8 +1,8 @@
-package com.example.akademik.api
+package com.diraardini_2511530009.akademik.api
 
-import com.example.akademik.model.MahasiswaDetailResponse
-import com.example.akademik.model.MahasiswaPostResponse
-import com.example.akademik.model.MahasiswaResponse
+import com.diraardini_2511530009.akademik.model.MahasiswaDetailResponse
+import com.diraardini_2511530009.akademik.model.MahasiswaPostResponse
+import com.diraardini_2511530009.akademik.model.MahasiswaResponse
 import retrofit2.Response
 import retrofit2.http.Body
 import retrofit2.http.DELETE

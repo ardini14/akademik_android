@@ -1,12 +1,12 @@
-package com.example.akademik
+package com.diraardini_2511530009.akademik
 
 import android.os.Bundle
 import android.view.View
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.lifecycleScope
-import com.example.akademik.api.ApiConfig
-import com.example.akademik.databinding.ActivityTambahMahasiswaBinding
+import com.diraardini_2511530009.akademik.api.ApiConfig
+import com.diraardini_2511530009.akademik.databinding.ActivityTambahMahasiswaBinding
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext

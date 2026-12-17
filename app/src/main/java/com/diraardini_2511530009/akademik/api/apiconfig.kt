@@ -1,4 +1,4 @@
-package com.example.akademik.api
+package com.diraardini_2511530009.akademik.api
 
 import okhttp3.OkHttpClient
 import okhttp3.logging.HttpLoggingInterceptor

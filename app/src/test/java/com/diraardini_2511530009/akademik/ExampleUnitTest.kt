@@ -1,4 +1,4 @@
-package com.example.akademik
+package com.diraardini_2511530009.akademik
 
 import org.junit.Test
 

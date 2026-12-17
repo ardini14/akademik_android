@@ -1,4 +1,4 @@
-package com.example.akademik
+package com.diraardini_2511530009.akademik
 
 import android.app.Activity
 import android.content.Intent
@@ -10,10 +10,10 @@ import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import androidx.lifecycle.lifecycleScope
 import androidx.recyclerview.widget.LinearLayoutManager
-import com.example.akademik.adapter.MahasiswaAdapter
-import com.example.akademik.api.ApiConfig
-import com.example.akademik.databinding.ActivityMainBinding
-import com.example.akademik.model.Mahasiswa
+import com.diraardini_2511530009.akademik.adapter.MahasiswaAdapter
+import com.diraardini_2511530009.akademik.api.ApiConfig
+import com.diraardini_2511530009.akademik.databinding.ActivityMainBinding
+import com.diraardini_2511530009.akademik.model.Mahasiswa
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
