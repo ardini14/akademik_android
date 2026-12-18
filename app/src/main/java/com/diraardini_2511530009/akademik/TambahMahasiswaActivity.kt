@@ -15,13 +15,10 @@ import retrofit2.HttpException
 import retrofit2.Response
 import java.io.IOException
 import java.net.SocketTimeoutException
-
 class TambahMahasiswaActivity : AppCompatActivity() {
 
     private lateinit var binding: ActivityTambahMahasiswaBinding
 
-    // Wajib untuk 400/404/409: body() = null, pesan ada di errorBody().
-    // Tanpa ini Toast hanya tampil "Conflict", bukan "nim sudah terdaftar".
     private fun parseErrorMessage(response: Response<*>): String {
         return try {
             val raw = response.errorBody()?.string()
